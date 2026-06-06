@@ -1,2 +1,4 @@
-# Files too large for GitHub (>100MB) — use Git LFS or external storage
+# Files over 50MB — use Git LFS or external storage for these
 Zip_time_series.csv
+zillow/City_Zhvi_AllHomes.csv
+zillow/City_Zhvi_SingleFamilyResidence.csv
